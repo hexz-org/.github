@@ -9,6 +9,7 @@ Hexz packs large datasets into compressed, indexed archives that support instant
 | Repository | Description |
 |---|---|
 | [hexz](https://github.com/hexz-org/hexz) | Core engine, CLI, Python bindings, and FUSE filesystem |
+| [hexz-examples](https://github.com/hexz-org/hexz-examples) | Real-world examples for ML training, checkpoint storage, and data pipelines |
 | hexz-platform | Web platform and dashboard (in development, not yet public) |
 
 ## Install
